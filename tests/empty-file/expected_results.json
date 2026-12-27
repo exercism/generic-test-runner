@@ -1,5 +1,7 @@
 {
-  "version": 1,
+  "features": {
+    "tests": []
+  },
   "status": "fail",
   "message": "TODO: replace with correct output"
 }
